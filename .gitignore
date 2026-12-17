@@ -1,0 +1,5 @@
+results/raw/
+*.gguf
+__pycache__/
+*.log
+.env
